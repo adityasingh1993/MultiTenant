@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Tenant Chatbot Demo</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 40px;
+            background-color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #0f172a;
+        }
+
+        code {
+            background: #e2e8f0;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .test-content {
+            margin-top: 20px;
+            padding: 20px;
+            border: 2px dashed #cbd5e1;
+            border-radius: 8px;
+            background: #f8fafc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Chatbot Widget Demo</h1>
+        <p>This page demonstrates the <strong>Multi-Tenant Chatbot Widget</strong>.</p>
+
+        <div class="test-content">
+            <h3>Test Context</h3>
+            <p>Try capturing this screen by typing <code>@screen</code> in the chat or clicking the camera icon!</p>
+            <p>The widget should appear in the bottom-right corner.</p>
+        </div>
+
+        <p><strong>Status:</strong> The widget is initialized with a test API Key.</p>
+    </div>
+
+    <!-- The Widget Script -->
+    <!-- Pointing to localhost:5173 for dev testing -->
+    <script src="http://localhost:5173/loader.js" data-api-key="TLsMRLtvR1Iigjzg3GVjPZ_czHk5AB1SYFvoRZ3j-u4"
+        data-app-type="sales">
+        </script>
+</body>
+
+</html>

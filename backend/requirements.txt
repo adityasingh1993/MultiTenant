@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+jinja2
+# Multimedia processing
+pypdf
+python-docx
+python-pptx
+
+# MCP
+mcp
